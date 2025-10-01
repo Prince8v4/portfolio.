@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Kumar Gupta - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-left">
+                    <div class="profile-image">
+                        <img src="prince.jpg" alt="Prince Kumar Gupta">
+                    </div>
+                </div>
+                <div class="about-right">
+                    <h1 class="name">Prince Kumar</h1>
+                    <p class="description">
+                        Passionate developer and AI enthusiast dedicated to creating innovative web solutions. 
+                        I specialize in building modern, responsive websites and leveraging AI technologies 
+                        to solve complex problems. With a strong foundation in multiple programming languages 
+                        and a keen eye for design, I bring ideas to life through code.
+                    </p>
+                    <a href="prince resume.pdf"><button class="resume-btn" onclick="downloadResume()">
+                        <i class="fas fa-download"></i> Download Resume
+                    </button>
+                </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-content">
+                <a href="https://princeinfrapvtltd.netlify.app/" target="_blank" class="project-card">
+                    <div class="project-image-wrapper">
+                        <img src="Screenshot 2025-10-01 175335.png" alt="Prince Infra Project" class="project-image">
+                    </div>
+                    <div class="project-info">
+                        <h3>Prince Infra Pvt Ltd</h3>
+                        <p>A modern infrastructure company website</p>
+                        <span class="project-link">View Project <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Creating responsive, modern websites with clean code and optimal performance. From landing pages to full-stack applications.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Prompting</h3>
+                    <p>Expert in crafting effective AI prompts and leveraging AI tools to enhance productivity and create innovative solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="90">
+                        <svg class="progress-ring" width="180" height="180">
+                            <circle class="progress-ring-bg" cx="90" cy="90" r="70"></circle>
+                            <circle class="progress-ring-circle" cx="90" cy="90" r="70"></circle>
+                        </svg>
+                        <div class="skill-content">
+                            <img src="html.png" alt="HTML" class="skill-logo">
+                            <span class="skill-percent">90%</span>
+                        </div>
+                    </div>
+                    <p class="skill-name">HTML</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="85">
+                        <svg class="progress-ring" width="180" height="180">
+                            <circle class="progress-ring-bg" cx="90" cy="90" r="70"></circle>
+                            <circle class="progress-ring-circle" cx="90" cy="90" r="70"></circle>
+                        </svg>
+                        <div class="skill-content">
+                            <img src="js.png" alt="JavaScript" class="skill-logo">
+                            <span class="skill-percent">85%</span>
+                        </div>
+                    </div>
+                    <p class="skill-name">JavaScript</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="75">
+                        <svg class="progress-ring" width="180" height="180">
+                            <circle class="progress-ring-bg" cx="90" cy="90" r="70"></circle>
+                            <circle class="progress-ring-circle" cx="90" cy="90" r="70"></circle>
+                        </svg>
+                        <div class="skill-content">
+                            <img src="letter-c.png" alt="C" class="skill-logo">
+                            <span class="skill-percent">75%</span>
+                        </div>
+                    </div>
+                    <p class="skill-name">C</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="80">
+                        <svg class="progress-ring" width="180" height="180">
+                            <circle class="progress-ring-bg" cx="90" cy="90" r="70"></circle>
+                            <circle class="progress-ring-circle" cx="90" cy="90" r="70"></circle>
+                        </svg>
+                        <div class="skill-content">
+                            <img src="python.png" alt="Python" class="skill-logo">
+                            <span class="skill-percent">80%</span>
+                        </div>
+                    </div>
+                    <p class="skill-name">Python</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="95">
+                        <svg class="progress-ring" width="180" height="180">
+                            <circle class="progress-ring-bg" cx="90" cy="90" r="70"></circle>
+                            <circle class="progress-ring-circle" cx="90" cy="90" r="70"></circle>
+                        </svg>
+                        <div class="skill-content">
+                            <img src="prompt.png" alt="Prompt Writing" class="skill-logo">
+                            <span class="skill-percent">95%</span>
+                        </div>
+                    </div>
+                    <p class="skill-name">Prompt Writing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback" class="section">
+        <div class="container">
+            <h2 class="section-title">Send Feedback</h2>
+            <form id="feedbackForm" class="feedback-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" rows="5" placeholder="Your Feedback" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <span class="btn-text">Send Feedback</span>
+                    <span class="btn-loading" style="display: none;">Sending...</span>
+                </button>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.instagram.com/_prince._gupta_._/" target="_blank" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/prince-kumar-330124341/" target="_blank" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/Prince8v4" target="_blank" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+            <p class="copyright">&copy; 2025 Prince Kumar Gupta. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
